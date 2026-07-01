@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ABC Design — Selected Work</title>
+    <meta
+      name="description"
+      content="Filterable portfolio gallery for ABC Design, a web development studio in Astana. Filter projects by category and technology, search and sort in real time."
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=Space+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#grid">Skip to projects</a>
+
+    <!-- Screen-reader live region for state announcements -->
+    <div id="status" class="visually-hidden" aria-live="polite"></div>
+
+    <!-- ===================== Masthead ===================== -->
+    <header class="masthead">
+      <div class="masthead__inner">
+        <div class="masthead__bar">
+          <div class="wordmark">
+            ABC<span class="wordmark__dot">.</span>Design
+          </div>
+          <div class="masthead__actions">
+            <span class="wordmark__tag">Portfolio</span>
+            <button
+              id="theme"
+              class="icon-btn"
+              type="button"
+              aria-pressed="false"
+              aria-label="Toggle dark mode"
+              title="Toggle dark mode"
+            >
+              <span class="icon-btn__icon" aria-hidden="true">◑</span>
+            </button>
+          </div>
+        </div>
+
+        <h1 class="hero__title">
+          We design and build websites,<br />stores and web apps.
+        </h1>
+        <p class="hero__lead">
+          ABC Design is a web development studio in Astana. Below is a selection
+          of our work — filter by category and technology, search, or sort to
+          explore what we make.
+        </p>
+
+        <!-- Live headline stats -->
+        <dl class="stats" id="stats" aria-label="Studio at a glance">
+          <div class="stat">
+            <dd class="stat__num" data-stat="projects">0</dd>
+            <dt class="stat__label">Projects shipped</dt>
+          </div>
+          <div class="stat">
+            <dd class="stat__num" data-stat="clients">0</dd>
+            <dt class="stat__label">Happy clients</dt>
+          </div>
+          <div class="stat">
+            <dd class="stat__num" data-stat="tech">0</dd>
+            <dt class="stat__label">Technologies</dt>
+          </div>
+          <div class="stat">
+            <dd class="stat__num" data-stat="since">—</dd>
+            <dt class="stat__label">Building since</dt>
+          </div>
+        </dl>
+      </div>
+    </header>
+
+    <!-- ===================== Sticky filter toolbar ===================== -->
+    <section class="toolbar" aria-label="Filter projects">
+      <div class="toolbar__row">
+        <div
+          id="categories"
+          class="pills"
+          role="tablist"
+          aria-label="Filter by category"
+        ></div>
+        <div class="toolbar__tools">
+          <div class="field field--search">
+            <span class="field__icon" aria-hidden="true">⌕</span>
+            <label for="search" class="visually-hidden">Search projects</label>
+            <input
+              id="search"
+              type="search"
+              class="search"
+              placeholder="Search title, client, tech…"
+              autocomplete="off"
+            />
+          </div>
+          <div class="field">
+            <label for="sort" class="visually-hidden">Sort projects</label>
+            <select id="sort" class="select">
+              <option value="recent">Newest first</option>
+              <option value="oldest">Oldest first</option>
+              <option value="az">Title A–Z</option>
+              <option value="za">Title Z–A</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <div class="toolbar__row toolbar__row--tags">
+        <div id="tags" class="chips" aria-label="Filter by technology"></div>
+        <div class="toolbar__meta">
+          <button
+            id="featured"
+            class="toggle"
+            type="button"
+            aria-pressed="false"
+          >
+            ★ Featured only
+          </button>
+          <div class="viewswitch" role="group" aria-label="View mode">
+            <button
+              id="view-grid"
+              class="viewswitch__btn is-active"
+              type="button"
+              data-view="grid"
+              aria-pressed="true"
+              title="Grid view"
+            >▦</button>
+            <button
+              id="view-list"
+              class="viewswitch__btn"
+              type="button"
+              data-view="list"
+              aria-pressed="false"
+              title="List view"
+            >≣</button>
+          </div>
+          <span id="count" class="count" aria-live="polite">— projects</span>
+          <button id="reset" class="reset" type="button">Reset</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Grid ===================== -->
+    <main class="wrap">
+      <div id="grid" class="grid" data-view="grid" aria-label="Projects" aria-busy="true"></div>
+
+      <div id="empty" class="empty" hidden>
+        <h2>No matches</h2>
+        <p>Try removing a filter or clearing the search.</p>
+        <button class="btn" type="button" id="empty-reset">Clear all filters</button>
+      </div>
+    </main>
+
+    <!-- ===================== Contact band ===================== -->
+    <section class="cta" id="contact">
+      <div class="cta__inner">
+        <h2 class="cta__title">Have a project in mind?</h2>
+        <p class="cta__lead">
+          We take on a handful of new builds each quarter. Tell us what you're
+          making.
+        </p>
+        <a class="btn btn--accent" href="mailto:hello@abcdesign.kz">Start a project →</a>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <span>ABC Design ЖШС — Astana, Kazakhstan</span>
+      <span class="foot__mono">Portfolio gallery · vanilla JS · no build step</span>
+    </footer>
+
+    <!-- ===================== Project detail dialog ===================== -->
+    <dialog id="detail" class="detail" aria-label="Project detail">
+      <button class="detail__close" type="button" aria-label="Close">✕</button>
+      <div class="detail__body"><!-- filled by app.js --></div>
+    </dialog>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,380 @@
+[
+  {
+    "id": "p01",
+    "title": "Nomad Coffee Roasters",
+    "client": "Nomad Coffee",
+    "category": "ecommerce",
+    "tags": ["JavaScript", "Node.js", "PostgreSQL"],
+    "year": 2025,
+    "url": "https://example.com/nomad-coffee",
+    "thumb": "assets/thumb-p01.svg",
+    "featured": true,
+    "duration": "8 weeks",
+    "team": 4,
+    "summary": "Online store with cart, checkout and an admin dashboard for order tracking.",
+    "description": "A full e-commerce platform for a specialty coffee roaster. We built a subscription-friendly storefront, a Stripe-based checkout, and an internal dashboard where the team fulfils and tracks orders in real time. The catalogue is fully managed from a headless admin, so the client updates roasts and pricing without touching code.",
+    "services": ["UX & UI design", "Frontend build", "Node.js API", "Payments integration"],
+    "results": [
+      { "label": "Conversion rate", "value": "+38%" },
+      { "label": "Checkout time", "value": "-45%" },
+      { "label": "Repeat orders", "value": "2.1x" }
+    ]
+  },
+  {
+    "id": "p02",
+    "title": "Astana Med Clinic",
+    "client": "Astana Med",
+    "category": "corporate",
+    "tags": ["JavaScript", "PHP", "MySQL"],
+    "year": 2025,
+    "url": "https://example.com/astana-med",
+    "thumb": "assets/thumb-p02.svg",
+    "featured": false,
+    "duration": "6 weeks",
+    "team": 3,
+    "summary": "Corporate site with online appointment booking and a doctor directory.",
+    "description": "A corporate website for a private medical clinic. Patients browse a searchable directory of doctors by specialty, read profiles, and book appointments through a slot-based calendar that syncs with the clinic's internal schedule. The site is fully bilingual (Kazakh / Russian).",
+    "services": ["Information architecture", "UI design", "Booking system", "SEO"],
+    "results": [
+      { "label": "Online bookings", "value": "+62%" },
+      { "label": "Phone load", "value": "-30%" },
+      { "label": "Bounce rate", "value": "-18%" }
+    ]
+  },
+  {
+    "id": "p03",
+    "title": "SteppeFit Landing",
+    "client": "SteppeFit",
+    "category": "landing",
+    "tags": ["HTML", "CSS", "JavaScript"],
+    "year": 2024,
+    "url": "https://example.com/steppefit",
+    "thumb": "assets/thumb-p03.svg",
+    "featured": false,
+    "duration": "2 weeks",
+    "team": 2,
+    "summary": "High-conversion product landing page with lead form and A/B tested hero.",
+    "description": "A single-page product launch for a fitness app. We ran two hero variants through an A/B test and shipped the winner, paired with a lead-capture form that pipes straight into the client's CRM. Built as static HTML/CSS/JS for instant load and easy hosting.",
+    "services": ["Copy & layout", "A/B testing", "Lead capture", "Animation"],
+    "results": [
+      { "label": "Lead sign-ups", "value": "+54%" },
+      { "label": "Load time", "value": "0.8s" },
+      { "label": "Lighthouse", "value": "99" }
+    ]
+  },
+  {
+    "id": "p04",
+    "title": "LogiTrack CRM",
+    "client": "LogiTrack",
+    "category": "crm",
+    "tags": ["React", "Node.js", "PostgreSQL"],
+    "year": 2025,
+    "url": "https://example.com/logitrack",
+    "thumb": "assets/thumb-p04.svg",
+    "featured": true,
+    "duration": "12 weeks",
+    "team": 5,
+    "summary": "Internal CRM for a logistics firm: deals pipeline, roles and reporting.",
+    "description": "A custom CRM that replaced a tangle of spreadsheets for a freight company. It gives dispatchers a drag-and-drop deal pipeline, role-based access for managers and agents, and a reporting module with exportable weekly summaries. Real-time updates keep every desk in sync.",
+    "services": ["Product design", "React frontend", "Role-based auth", "Reporting"],
+    "results": [
+      { "label": "Deals tracked", "value": "3,400+" },
+      { "label": "Admin time", "value": "-40%" },
+      { "label": "Team seats", "value": "28" }
+    ]
+  },
+  {
+    "id": "p05",
+    "title": "Tulpar Delivery App",
+    "client": "Tulpar",
+    "category": "mobile",
+    "tags": ["React", "JavaScript"],
+    "year": 2024,
+    "url": "https://example.com/tulpar",
+    "thumb": "assets/thumb-p05.svg",
+    "featured": false,
+    "duration": "10 weeks",
+    "team": 4,
+    "summary": "Cross-platform delivery app with live order status and map tracking.",
+    "description": "A cross-platform delivery app built with React Native. Customers place orders, watch a live map as their courier approaches, and rate the delivery afterward. Couriers get a lightweight driver mode with turn-by-turn handoff to the native maps app.",
+    "services": ["Mobile UX", "React Native", "Live tracking", "Push notifications"],
+    "results": [
+      { "label": "Orders / week", "value": "1,200" },
+      { "label": "Avg. rating", "value": "4.8" },
+      { "label": "Delivery ETA", "value": "-22%" }
+    ]
+  },
+  {
+    "id": "p06",
+    "title": "Aisha Boutique",
+    "client": "Aisha",
+    "category": "ecommerce",
+    "tags": ["JavaScript", "PHP", "MySQL"],
+    "year": 2023,
+    "url": "https://example.com/aisha",
+    "thumb": "assets/thumb-p06.svg",
+    "featured": false,
+    "duration": "7 weeks",
+    "team": 3,
+    "summary": "Fashion e-commerce with wishlist, filters and Kaspi payment integration.",
+    "description": "A fashion boutique store with faceted product filters, a persistent wishlist, and Kaspi.kz payment integration for the local market. Merchandising is managed through a simple admin so the owner can feature seasonal collections on the homepage.",
+    "services": ["UI design", "Storefront build", "Kaspi integration", "Admin panel"],
+    "results": [
+      { "label": "Avg. order value", "value": "+27%" },
+      { "label": "Wishlist saves", "value": "5,600" },
+      { "label": "Mobile sales", "value": "68%" }
+    ]
+  },
+  {
+    "id": "p07",
+    "title": "EduSpark LMS",
+    "client": "EduSpark",
+    "category": "webapp",
+    "tags": ["React", "Node.js", "MongoDB"],
+    "year": 2025,
+    "url": "https://example.com/eduspark",
+    "thumb": "assets/thumb-p07.svg",
+    "featured": true,
+    "duration": "14 weeks",
+    "team": 5,
+    "summary": "Learning platform with courses, quizzes and a progress dashboard.",
+    "description": "A learning management platform where instructors publish courses with video lessons and auto-graded quizzes, and learners track progress on a personal dashboard. Certificates are issued automatically on completion. Built as a single-page React app on a Node/MongoDB backend.",
+    "services": ["Product design", "React SPA", "Quiz engine", "Progress analytics"],
+    "results": [
+      { "label": "Active learners", "value": "9,000+" },
+      { "label": "Course completion", "value": "+41%" },
+      { "label": "Courses live", "value": "120" }
+    ]
+  },
+  {
+    "id": "p08",
+    "title": "Baiterek Construction",
+    "client": "Baiterek",
+    "category": "corporate",
+    "tags": ["HTML", "CSS", "JavaScript"],
+    "year": 2023,
+    "url": "https://example.com/baiterek",
+    "thumb": "assets/thumb-p08.svg",
+    "featured": false,
+    "duration": "5 weeks",
+    "team": 2,
+    "summary": "Corporate presentation site with an interactive project map.",
+    "description": "A presentation website for a construction company, anchored by an interactive map of completed and in-progress projects across Kazakhstan. Each pin opens a mini case study with photos and key facts. Optimised for slow site-office connections.",
+    "services": ["Brand site", "Interactive map", "Content design", "Performance"],
+    "results": [
+      { "label": "Leads / month", "value": "+35%" },
+      { "label": "Map interactions", "value": "12k" },
+      { "label": "Page weight", "value": "-52%" }
+    ]
+  },
+  {
+    "id": "p09",
+    "title": "GreenLeaf Landing",
+    "client": "GreenLeaf",
+    "category": "landing",
+    "tags": ["HTML", "CSS", "JavaScript"],
+    "year": 2024,
+    "url": "https://example.com/greenleaf",
+    "thumb": "assets/thumb-p09.svg",
+    "featured": false,
+    "duration": "3 weeks",
+    "team": 2,
+    "summary": "Eco-brand campaign landing with scroll animations and newsletter capture.",
+    "description": "A campaign landing page for an eco-friendly household brand. Scroll-linked animations reveal the product story section by section, ending in a newsletter sign-up that grew the launch waitlist. Fully responsive and motion-safe.",
+    "services": ["Art direction", "Scroll animation", "Newsletter", "Responsive build"],
+    "results": [
+      { "label": "Waitlist", "value": "8,200" },
+      { "label": "Scroll depth", "value": "+70%" },
+      { "label": "Share rate", "value": "3.4%" }
+    ]
+  },
+  {
+    "id": "p10",
+    "title": "MarketHub CRM",
+    "client": "MarketHub",
+    "category": "crm",
+    "tags": ["Vue", "Node.js", "PostgreSQL"],
+    "year": 2024,
+    "url": "https://example.com/markethub",
+    "thumb": "assets/thumb-p10.svg",
+    "featured": false,
+    "duration": "9 weeks",
+    "team": 4,
+    "summary": "Sales CRM with contact management, tasks and email templates.",
+    "description": "A sales CRM for a marketing agency, built on Vue. Reps manage contacts, schedule follow-up tasks, and send from a library of reusable email templates with merge fields. A pipeline board gives managers an at-a-glance view of every open deal.",
+    "services": ["UX design", "Vue frontend", "Email templates", "Task automation"],
+    "results": [
+      { "label": "Follow-up rate", "value": "+48%" },
+      { "label": "Deals closed", "value": "+19%" },
+      { "label": "Contacts", "value": "15k" }
+    ]
+  },
+  {
+    "id": "p11",
+    "title": "Qazaq Books Store",
+    "client": "Qazaq Books",
+    "category": "ecommerce",
+    "tags": ["Vue", "Node.js", "MongoDB"],
+    "year": 2025,
+    "url": "https://example.com/qazaq-books",
+    "thumb": "assets/thumb-p11.svg",
+    "featured": false,
+    "duration": "8 weeks",
+    "team": 3,
+    "summary": "Bookstore with full-text search, categories and reader reviews.",
+    "description": "An online bookstore focused on Kazakh-language titles. Full-text search spans titles, authors and descriptions, and readers leave star ratings and reviews that feed a 'most loved' shelf on the homepage. Built with Vue and a MongoDB catalogue.",
+    "services": ["Storefront design", "Full-text search", "Reviews system", "Vue build"],
+    "results": [
+      { "label": "Search usage", "value": "72%" },
+      { "label": "Reviews left", "value": "4,100" },
+      { "label": "Titles", "value": "6,800" }
+    ]
+  },
+  {
+    "id": "p12",
+    "title": "FitCoach Web App",
+    "client": "FitCoach",
+    "category": "webapp",
+    "tags": ["React", "JavaScript", "MongoDB"],
+    "year": 2023,
+    "url": "https://example.com/fitcoach",
+    "thumb": "assets/thumb-p12.svg",
+    "featured": false,
+    "duration": "10 weeks",
+    "team": 4,
+    "summary": "Workout planner with custom programs and a weekly progress chart.",
+    "description": "A web app where coaches build custom workout programs and clients log sessions against them. A weekly progress chart visualises volume and consistency, and reminders nudge clients on missed days. React frontend, MongoDB store.",
+    "services": ["Product design", "React app", "Charts", "Reminders"],
+    "results": [
+      { "label": "Weekly retention", "value": "+33%" },
+      { "label": "Programs built", "value": "1,900" },
+      { "label": "Sessions logged", "value": "84k" }
+    ]
+  },
+  {
+    "id": "p13",
+    "title": "Sygnak Real Estate",
+    "client": "Sygnak Estate",
+    "category": "corporate",
+    "tags": ["React", "Node.js", "PostgreSQL"],
+    "year": 2025,
+    "url": "https://example.com/sygnak",
+    "thumb": "assets/thumb-p13.svg",
+    "featured": true,
+    "duration": "11 weeks",
+    "team": 4,
+    "summary": "Property listings portal with map search and saved-search alerts.",
+    "description": "A real-estate portal where buyers search listings on an interactive map, filter by price, rooms and district, and save searches to get email alerts when matching properties appear. Agents manage listings through a dedicated back office.",
+    "services": ["Portal design", "Map search", "Alert engine", "Agent back office"],
+    "results": [
+      { "label": "Saved searches", "value": "11k" },
+      { "label": "Lead quality", "value": "+29%" },
+      { "label": "Listings", "value": "3,200" }
+    ]
+  },
+  {
+    "id": "p14",
+    "title": "Dala Tours Booking",
+    "client": "Dala Tours",
+    "category": "webapp",
+    "tags": ["Vue", "Node.js", "PostgreSQL"],
+    "year": 2024,
+    "url": "https://example.com/dala-tours",
+    "thumb": "assets/thumb-p14.svg",
+    "featured": false,
+    "duration": "9 weeks",
+    "team": 3,
+    "summary": "Tour booking app with availability calendar and instant payment.",
+    "description": "A booking app for a regional travel operator. Travellers browse tours, check live availability on a calendar, and pay instantly to reserve a seat. The operator manages capacity and seasonal pricing from an admin dashboard.",
+    "services": ["Booking UX", "Availability engine", "Payments", "Admin dashboard"],
+    "results": [
+      { "label": "Direct bookings", "value": "+58%" },
+      { "label": "No-shows", "value": "-24%" },
+      { "label": "Tours listed", "value": "140" }
+    ]
+  },
+  {
+    "id": "p15",
+    "title": "Shanyrak Landing",
+    "client": "Shanyrak Home",
+    "category": "landing",
+    "tags": ["HTML", "CSS", "JavaScript"],
+    "year": 2025,
+    "url": "https://example.com/shanyrak",
+    "thumb": "assets/thumb-p15.svg",
+    "featured": false,
+    "duration": "2 weeks",
+    "team": 2,
+    "summary": "Pre-launch landing for a smart-home brand with waitlist and FAQ.",
+    "description": "A pre-launch landing page for a smart-home startup. A crisp hero, feature highlights, an animated FAQ and a waitlist form built the early audience before the product shipped. Static and fast, with motion-safe reveals.",
+    "services": ["Landing design", "Waitlist", "FAQ UX", "Animation"],
+    "results": [
+      { "label": "Waitlist", "value": "5,900" },
+      { "label": "Lighthouse", "value": "100" },
+      { "label": "CTR to signup", "value": "9.1%" }
+    ]
+  },
+  {
+    "id": "p16",
+    "title": "Aitu Career Portal",
+    "client": "Astana IT University",
+    "category": "webapp",
+    "tags": ["React", "Node.js", "MongoDB"],
+    "year": 2025,
+    "url": "https://example.com/aitu-careers",
+    "thumb": "assets/thumb-p16.svg",
+    "featured": false,
+    "duration": "12 weeks",
+    "team": 5,
+    "summary": "Student job board connecting students with internships and employers.",
+    "description": "A career portal for a university that connects students with internships and employers. Students build profiles and apply in one click, employers post roles and shortlist candidates, and the career office tracks placements on a dashboard.",
+    "services": ["Product design", "React SPA", "Applicant tracking", "Analytics"],
+    "results": [
+      { "label": "Placements", "value": "+46%" },
+      { "label": "Employers", "value": "180" },
+      { "label": "Applications", "value": "12k" }
+    ]
+  },
+  {
+    "id": "p17",
+    "title": "Bazar Retail POS",
+    "client": "Bazar Retail",
+    "category": "crm",
+    "tags": ["Vue", "Node.js", "MySQL"],
+    "year": 2023,
+    "url": "https://example.com/bazar-pos",
+    "thumb": "assets/thumb-p17.svg",
+    "featured": false,
+    "duration": "13 weeks",
+    "team": 5,
+    "summary": "Point-of-sale and inventory system for a small retail chain.",
+    "description": "A point-of-sale and inventory system for a three-store retail chain. Cashiers ring up sales on a touch-friendly interface while stock levels sync across locations in real time. Owners get daily sales and low-stock reports by email.",
+    "services": ["POS UX", "Inventory sync", "Reporting", "Multi-store roles"],
+    "results": [
+      { "label": "Checkout speed", "value": "+31%" },
+      { "label": "Stockouts", "value": "-44%" },
+      { "label": "Stores live", "value": "3" }
+    ]
+  },
+  {
+    "id": "p18",
+    "title": "Aruana Beauty Store",
+    "client": "Aruana",
+    "category": "ecommerce",
+    "tags": ["JavaScript", "Node.js", "MongoDB"],
+    "year": 2024,
+    "url": "https://example.com/aruana",
+    "thumb": "assets/thumb-p18.svg",
+    "featured": false,
+    "duration": "7 weeks",
+    "team": 3,
+    "summary": "Cosmetics store with subscription boxes and loyalty points.",
+    "description": "A cosmetics e-commerce store with a monthly subscription-box option and a loyalty-points program that rewards repeat buyers. Personalised product recommendations on the homepage lifted average basket size across the launch quarter.",
+    "services": ["Storefront design", "Subscriptions", "Loyalty program", "Recommendations"],
+    "results": [
+      { "label": "Subscribers", "value": "3,700" },
+      { "label": "Repeat rate", "value": "+36%" },
+      { "label": "Basket size", "value": "+22%" }
+    ]
+  }
+]
